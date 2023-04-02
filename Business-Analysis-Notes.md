@@ -2,8 +2,14 @@
 - is a document that outlines the detailed requirements for a specific business project or initiative. It typically includes information such as the project scope, objectives, functional and non-functional requirements, constraints, assumptions, risks, and other relevant details.
 
 # Reading Notes
-![image](https://user-images.githubusercontent.com/47874245/229308028-52502420-7bc9-4779-95a8-dd6e57c9bd6b.png)
-![image](https://user-images.githubusercontent.com/47874245/229308036-78862f6d-3bbe-48ee-85e0-392ac828b20e.png)
+* SWEBOKwiki [Business or Mission Analysis](https://www.sebokwiki.org/wiki/Business_or_Mission_Analysis)
+* 29148-2018 6.2 Business or mission analysis process
+* 29148-2018 8.2.2 BRS example outline
+* 29148-2018 9.3 Business requirements specification (BRS) content
+* The Business Analysis Process: 8 Steps to Being an Effective Business Analyst (through step 4) 
+* [Research / Information Literacy](https://sites.google.com/site/profvanselow/success/research)
+* "Software Requirements" Weigers book Ch. 4 The business analyst
+* "Software Requirements" Weigers book Ch. 5 Establishing the business requirements
 
 # My Business Analysis 
 What I did to create the BRS was following these steps; gathering requirements, analyze requirements, define scope, create functional requirements, develop non-functional requirements, specify constraints and assumptions, define risks, review and validate all parties involved. 
